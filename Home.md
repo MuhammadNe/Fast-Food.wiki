@@ -1,6 +1,6 @@
 #**Welcome to the Fast-Food wiki!**
 
-INSERT-LOGO-HERE
+<a img="https://www.dropbox.com/s/nc1m80ojj5yb7r2/Untitled.jpg?dl=0"></a>
 
 ##About : 
 Fast Food is an android application that provides a quick guidance to the best and cheap restaurants in your area, according to real-time experiments from other people, submitting their ratings, comments, and even upload a picture to save you the hard time searching.
