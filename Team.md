@@ -2,11 +2,11 @@
 
 ## Members : 
 
-| GITHUB Username        | Email         | Name             |
-| -------------          |:-------------:| ----------------:|           
-| <a href="https://github.com/MuhammadNe/">MuhammadNe</a>   | muhammad.ne1@gmail.com | Muhammad Neiroukh |
-| <a href="https://github.com/SultanKh">SultanKh</a>        | sultan.kh30@gmail.com  | Sultan Khalayleh |
-| <a href="https://github.com/amarode">amarode</a>          | amarod@post.jce.a.il   | Omer Odetalla |
+| GITHUB Username        | Email         | Name             |Skype|
+| -------------          |:-------------:| ----------------:|----:|       
+| <a href="https://github.com/MuhammadNe/">MuhammadNe</a>   | muhammad.ne1@gmail.com | Muhammad Neiroukh |Will Be Added|
+| <a href="https://github.com/SultanKh">SultanKh</a>        | sultan.kh30@gmail.com  | Sultan Khalayleh |Will Be Added|
+| <a href="https://github.com/amarode">amarode</a>          | amarod@post.jce.a.il   | Omer Odetalla |Will Be Added|
 
 ## Sponsors : 
 <ul>
