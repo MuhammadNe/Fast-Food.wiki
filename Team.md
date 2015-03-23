@@ -15,7 +15,7 @@
 </ul>
 
 ## Our Values : 
-
+We aim to develop a great app yet user friendly, and do our best to deliver on time.
 
 ## How To Contact : 
 <ul>
