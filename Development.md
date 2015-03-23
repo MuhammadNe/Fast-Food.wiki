@@ -13,8 +13,9 @@ Distribution will be done using Google App Engine - <a href="http://jce-fast-foo
 <br>
 Sharing via GitHub - <a href="https://github.com/MuhammadNe/Fast-Food">Click Here</a>.
 
-## Coding Conventions : 
+##Flow Chart : 
 
+<img src="http://s6.postimg.org/8zyf58ajl/flow.png"/>
 
 
 
