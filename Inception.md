@@ -10,11 +10,16 @@ Team members can contact each other on anytime using one of the ways listed in <
 ##RAD : 
 <img src="http://www.esnd.com/sites/default/files/rad.jpg">
 
-##Features : 
-Will Be Updated Soon.
+##Application Features : 
+<ul>
+<li> Rating</li>
+<li> Comments </li>
+<li> Uploading photos </li>
+<li> Sharing on facebook </li>
+</ul>
 
 ##Project Schedual : 
 Will Be Updated Soon.
 
 ##Risks : 
-Will Be Updated Soon.
+Using Facebook SDK to connect app to facebook : This risk will be fixed simply by checking tutorials and documentations on Facebook Developers and google.
