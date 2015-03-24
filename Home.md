@@ -4,6 +4,7 @@
 ##About : 
 Fast Food is an android application that provides a quick guidance to the best and cheap restaurants in your area, according to real-time experiments from other people, submitting their ratings, comments, and even upload a picture to save you the hard time searching.
 <br>
+This project belongs to the JCE -Jerusalem College Of Engineering- Course "Software Engineering. Click <a href="https://github.com/jce-il/se-class/wiki">here</a> to find more about this course.
 
 
 
