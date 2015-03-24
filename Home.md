@@ -3,6 +3,8 @@
 <img src="http://s6.postimg.org/ag5c9mo2p/logo.jpg">
 ##About : 
 Fast Food is an android application that provides a quick guidance to the best and cheap restaurants in your area, according to real-time experiments from other people, submitting their ratings, comments, and even upload a picture to save you the hard time searching.
+<br>
+
 
 
 
