@@ -33,7 +33,7 @@ For Information About Team And Contact.
 <a href="https://github.com/MuhammadNe/Fast-Food/wiki/User-Manual">User Manual</a>
 
 ###SRS :
-<a href="https://www.dropbox.com/s/f0r5u0zgsw4kdwp/FFood.docx?dl=0">SRS</a>
+<a href="https://www.dropbox.com/s/f0r5u0zgsw4kdwp/FFood.docx?dl=0">SRS</a> -
 <a href="https://www.dropbox.com/s/hww138l6mt6xfmc/Layout.pptx?dl=0">App Layout</a>
 
 ###Chat : 
