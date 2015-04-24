@@ -1,7 +1,7 @@
-Introduction : 
+## Introduction : 
 
 
-Capabilities : 
+### Capabilities : 
 
 |  -  | **Capabilities** | **Priority** | **Description** | **Risk** |
 | --- | --- | ---| --- | --- |
@@ -13,6 +13,6 @@ Capabilities :
 | 6 | Navigating | Medium | Navigating To Any Chosen Restaurant | Might Be A Trouble To Foreign People Trying To Find A Restaurant In An Unknown City To Them |
 | 7 | Display Restaurants List According To Distance Or Rating | Medium | This Feature Helps Users To Find A Good Restaurant Even Faster | |
 
-Deployment Diagram : 
+### Deployment Diagram : 
 
 
