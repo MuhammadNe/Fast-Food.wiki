@@ -14,7 +14,7 @@
 | 7 | Display Restaurants List According To Distance Or Rating | Medium | This Feature Helps Users To Find A Good Restaurant Even Faster | |
 
 ### 2.Deployment Diagram : 
-<img src="http://s6.postimg.org/qzhpogo9p/Deployment_Diagram.jpg">
+<img src="http://imageupload.co.uk/images/2015/04/25/DeploymentDiagram.jpg">
 
 ### 3. CRC Cards & Class/Object
 
