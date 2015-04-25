@@ -19,7 +19,7 @@
 ### 3. CRC Cards & Class/Object
 
 ### 4. Sequence Diagrams
-![Sequence](http://s6.postimg.org/d73astxi5/Sequence.jpg | height = 100px)
 
+<a href="url"><img src="http://s6.postimg.org/d73astxi5/Sequence.jpg" align="left" height="100" width="100" ></a>
 ### 5. Persistence
 
