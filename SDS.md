@@ -20,7 +20,10 @@ This Document
 
 ### 3. CRC Cards & Class/Object
 <img src="http://imageupload.co.uk/images/2015/04/25/ServerSide.jpg">
+</br>
 <img src="http://imageupload.co.uk/images/2015/04/25/ClientSide.jpg">
+</br>
+**Cards :**
 <img src="http://imageupload.co.uk/images/2015/04/25/CRC.jpg">
 ### 4. Sequence Diagrams
 
