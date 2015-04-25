@@ -22,8 +22,9 @@ This Document
 <img src="http://imageupload.co.uk/images/2015/04/25/ServerSide.jpg">
 </br>
 <img src="http://imageupload.co.uk/images/2015/04/25/ClientSide.jpg">
+
+### Cards :
 </br>
-**Cards :**
 <img src="http://imageupload.co.uk/images/2015/04/25/CRC.jpg">
 ### 4. Sequence Diagrams
 
