@@ -14,12 +14,12 @@
 | 7 | Display Restaurants List According To Distance Or Rating | Medium | This Feature Helps Users To Find A Good Restaurant Even Faster | |
 
 ### 2.Deployment Diagram : 
-![Deployment Diagram](http://s6.postimg.org/qzhpogo9p/Deployment_Diagram.jpg)
+<img src="http://s6.postimg.org/qzhpogo9p/Deployment_Diagram.jpg">
 
 ### 3. CRC Cards & Class/Object
 
 ### 4. Sequence Diagrams
-![Sequence Diagram](http://s6.postimg.org/d73astxi5/Sequence.jpg)
+<img src="http://s6.postimg.org/d73astxi5/Sequence.jpg">
 
 ### 5. Persistence
 
