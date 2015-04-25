@@ -19,7 +19,9 @@ This Document
 <img src="http://imageupload.co.uk/images/2015/04/25/DeploymentDiagram2.jpg">
 
 ### 3. CRC Cards & Class/Object
-
+<img src="http://imageupload.co.uk/images/2015/04/25/ServerSide.jpg">
+<img src="http://imageupload.co.uk/images/2015/04/25/ClientSide.jpg">
+<img src="http://imageupload.co.uk/images/2015/04/25/CRC.jpg">
 ### 4. Sequence Diagrams
 
 <img src="http://imageupload.co.uk/images/2015/04/25/Sequence3e83a.jpg">
