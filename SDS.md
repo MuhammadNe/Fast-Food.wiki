@@ -1,7 +1,8 @@
 ## Introduction : 
 
-### OverView : 
-This Document 
+### Overview : 
+This Document implements and discuss our app functionality and it's components,more details are displayed in which 
+this the base for our next coding step.
 
 ###  1.Capabilities : 
 
