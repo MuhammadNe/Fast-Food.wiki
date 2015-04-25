@@ -19,7 +19,7 @@
 ### 3. CRC Cards & Class/Object
 
 ### 4. Sequence Diagrams
-<img src="https://www.dropbox.com/s/lfjn68p24aw4ruu/Sequence.jpg?dl=0"/>
+![Sequence](https://www.dropbox.com/s/lfjn68p24aw4ruu/Sequence.jpg?dl=0)
 ### 5. Persistence
 
 
