@@ -20,6 +20,6 @@
 
 ### 4. Sequence Diagrams
 
-<a href="url"><img src="http://postimg.org/image/d73astxi5/" ></a>
+<a href="url"><img src="http://imageupload.co.uk/image/ZR7y" ></a>
 ### 5. Persistence
 
