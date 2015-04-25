@@ -22,4 +22,4 @@
 
 <img src="http://imageupload.co.uk/images/2015/04/25/Sequence4f4ea.jpg">
 ### 5. Persistence
-
+<img src="http://imageupload.co.uk/images/2015/04/25/Persistence.jpg">
