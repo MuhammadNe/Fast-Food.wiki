@@ -15,7 +15,8 @@ Using any android smartphone with version 2.3 (Gingerbread) or up
 
 ###Searching for a restaurant : 
 
-After download and installing, you will find the icon in the android apps pages<br>
+After download and installing, you will find the icon in the android apps pages : <br>
+
 1. Click on the icon, GPS and Internet access might me needed in order to continue.<br>
 2. As a default, a restaurants list layout will be displayed contains all nearby Restaurants, you can sort list by Distance, or Rating.<br>
 3. Clicking any restaurant will lead to popping a small window containing the following : Type, Rate, Comment, Distance, Pic (if available). Also there will be an option "View On Map".<br>
