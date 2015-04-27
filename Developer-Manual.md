@@ -37,10 +37,16 @@ a.activity_main : fragment layout containing the map, also contains an EditText 
 3. Minimum SDK must be 2.3 GingerBread, Compile with must be 5.1.1, Target anything in between these 2 SDKs.
 4.Click next, next, next, next, finish. 
 
+
 ##Complining the app : 
 
 Create the files exactly as listed in the "Explaining the classes" above.
 Using eclipse ADT, either create a new emulator, or connecting a real android smartphone using USB, Click the "run" button, chose the wanted machine to run, and try it.
+
+
+##Debugging the app : 
+This is how you debug the app.
+
 
 ##Creating a new version : 
 
