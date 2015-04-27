@@ -1,4 +1,4 @@
-##How To Get The Code : 
+##Get The Code : 
 
 If you already have Eclipse ADT version 4.4 luna "or the latest version", then you can get the code from here, or you can find it there.
 
