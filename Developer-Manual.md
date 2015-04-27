@@ -58,4 +58,6 @@ Since this product can only be ran on a machine which the others can't see, it w
 
 ##Checking and adding a new bug : 
 
+##Coding Comments : 
 
+All classes will provided with comments to make it easily understand and modify any part of the code.
