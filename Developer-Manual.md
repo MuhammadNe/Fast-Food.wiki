@@ -35,11 +35,11 @@ Using eclipse ADT, either create a new emulator, or connecting a real android sm
 
 ##Creating a new version : 
 
-Since this product can only be ran on a machine which the others can't see, it will be done by exporting a compiled FastFood.apk version and sending it to everyone via Emails, to do so : 
-1. click File, Export, Android, Android Application Project.
-2. Under the same project you are working on click next, then create a new keystore in order to update to new versions in the future. 
-3. Fill in the table with not important data, and export it, email it, and all developers will be able to see.
-4. I case of which the current app is working correctly as needed, the codes on the this site will be updated.
+Since this product can only be ran on a machine which the others can't see, it will be done by exporting a compiled FastFood.apk version and sending it to everyone via Emails, to do so : <br>
+1. click File, Export, Android, Android Application Project.<br>
+2. Under the same project you are working on click next, then create a new keystore in order to update to new versions in the future. <br>
+3. Fill in the table with not important data, and export it, email it, and all developers will be able to see.<br>
+4. I case of which the current app is working correctly as needed, the codes on the this site will be updated.<br>
 
 ##Checking and adding a new bug : 
 
