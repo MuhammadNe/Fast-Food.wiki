@@ -2,6 +2,15 @@
 
 If you already have Eclipse ADT version 4.4 luna "or the latest version", then you can get the code from here, or you can find it there.
 
+##License : 
+
+Copyright (c) 2015 [Sultan KH] [Omer Od] [Muhammad Ne] [JCE].
+
+Copyright is very much is is.
+
+
+
+
 ##Explaining the classes : 
 
 **1. Manifest :**
