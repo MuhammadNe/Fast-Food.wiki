@@ -12,13 +12,11 @@ To add the API license, open the Manifest.xml, find the "<!--  ADDING THE DEBUGG
 2. Activities : 
 
 Activities include all the needed programming for the several layouts to get the app running : 
- 
 a. MainActivity.java : represents the map using google maps API, and gets the current location.
 
 3. Layout : 
 
 All the appearance needed for this app : 
-
 a.activity_main : fragment layout containing the map, also contains an EditText view to type in any location, and a button to get the current location 
 
 
