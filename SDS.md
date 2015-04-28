@@ -1,10 +1,10 @@
-## Introduction : 
+# Introduction : 
 
-### Overview : 
+## Overview : 
 This Document implements and discuss our app functionality and it's components,more details are displayed in which 
 this the base for our next coding step.
 
-###  1.Capabilities : 
+##  1.Capabilities : 
 
 |  -  | **Capabilities** | **Priority** | **Description** | **Risk** |
 | --- | --- | ---| --- | --- |
@@ -16,10 +16,10 @@ this the base for our next coding step.
 | 6 | Navigating | Medium | Navigating To Any Chosen Restaurant | Might Be A Trouble To Foreign People Trying To Find A Restaurant In An Unknown City To Them |
 | 7 | Display Restaurants List According To Distance Or Rating | Medium | This Feature Helps Users To Find A Good Restaurant Even Faster | |
 
-### 2.Deployment Diagram : 
+## 2.Deployment Diagram : 
 <img src="http://imageupload.co.uk/images/2015/04/25/DeploymentDiagram2.jpg">
 
-### 3. CRC Cards & Class/Object
+## 3. CRC Cards & Class/Object
 <img src="http://imageupload.co.uk/images/2015/04/25/ServerSide.jpg">
 </br>
 <img src="http://imageupload.co.uk/images/2015/04/25/ClientSide.jpg">
@@ -27,16 +27,16 @@ this the base for our next coding step.
 ### Cards :
 </br>
 <img src="http://imageupload.co.uk/images/2015/04/25/CRC.jpg">
-### 4. Sequence Diagrams
+## 4. Sequence Diagrams
 
 <img src="http://imageupload.co.uk/images/2015/04/25/Sequence3e83a.jpg">
-### 5. Persistence
+## 5. Persistence
 <img src="http://imageupload.co.uk/images/2015/04/25/Persistence2.jpg">
 
-### 6. Non Functional Requirements 
+## 6. Non Functional Requirements 
 Nothing At This Point
 
-### 7.Risk Management
+## 7.Risk Management
 
 | **Risk** | **Severity** | **Probability** | **Avoidance** |
 | --- | --- | ---| --- |
@@ -45,6 +45,6 @@ Nothing At This Point
 | A user posting false/bad information | High | High | There will be a button next to any restaurant or comment with the shape of an Exclamation Mark "!", that reports the user for bad posting |
 | Lack of time for developing the App | High | Medium | We will start developing the essential parts of the app, making a working product, then focus on the features. |
 
-### User Manual : 
+## 8. User Manual : 
 
 <a href="https://github.com/MuhammadNe/Fast-Food/wiki/User-Manual">User Manual.</a>
