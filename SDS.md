@@ -38,7 +38,7 @@ Nothing At This Point
 
 ### 7.Risk Management
 
-| Risk | Severity | Probability | Avoidance |
+| **Risk** | **Severity** | **Probability** | **Avoidance** |
 | Non compatibility with different mobile screen sizes | High | Low | We will run the application at each stage of development using wide number of virtual devices to ensure that the application is compatible with all screen sizes.|
 | A spamming bot | Medium | Medium | We will create an algorithm that catches any bot with high amount of restaurants adding, in case of which the bot is spamming with wrong information, the bot will be blocked according to its Facebook name |
 | A user posting false/bad information | High | High | There will be a button next to any restaurant or comment with the shape of an Exclamation Mark "!", that reports the user for bad posting |
