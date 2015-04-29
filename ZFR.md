@@ -24,8 +24,9 @@ This documentation describes the procedures for developing this app, scheduling 
 
 | #| Task Name | Task Description |
 | --- | --- | --- |
-|1 |a |a |
-|2 |a |a | 
+|1 | Finishing Essential Client Side | We need to finish all essential tasks described in the issues page.  |
+|2 | Staring the Server Side | We will start working with the server side, learn everything we need to know in order to prevent future bugs from happening  |
+|3 | Saving And Retrieving Data From Server Side | After task 2, we will start sending data from the app to the server side, save it there, and then retrieve it whenever the app is opened | 
 
 
 
