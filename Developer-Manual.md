@@ -57,4 +57,4 @@ Checking for bugs will be done during the compiling and testing step.<br>
 Adding a new bug will be done inside the <a href="https://github.com/MuhammadNe/Fast-Food/issues">Product Backlog</a> page, under the label of "bug".
 ##Coding Comments : 
 
-All classes will provided with comments to make it easily understand and modify any part of the code.
+All classes will be provided with comments to make it easy to understand and modify any part of the code.
