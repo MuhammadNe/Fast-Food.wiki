@@ -1,4 +1,4 @@
-##Get The Code : 
+##Get the code : 
 
 If you already have Eclipse ADT version 4.4 luna "or the latest version", then you can get the code from <a href="https://github.com/MuhammadNe/Fast-Food/tree/master/FastFood">here.</a>
 
