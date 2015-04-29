@@ -1,4 +1,4 @@
-##Get the code : 
+##Get The Code : 
 
 If you already have Eclipse ADT version 4.4 luna "or the latest version", then you can get the code from <a href="https://github.com/MuhammadNe/Fast-Food/tree/master/FastFood">here.</a>
 
@@ -8,7 +8,7 @@ Copyright (c) 2015 [Sultan KH] [Omer Od] [Muhammad Ne] [JCE].
 
 Will be added
 
-##Explaining the classes : 
+##Explaining The Classes : 
 
 **1. Manifest :**
 
@@ -25,7 +25,7 @@ Activities include all the needed programming for the several layouts to get the
 
 All the appearance needed for this app 
  
-##Creating a new Android roject : 
+##Creating A New Android Project : 
 
 1. Inside eclipse ADT click file, new, other, Android Application Project.
 2. Write the Application name "FastFood". project name "FastFood", Package name "android.FastFood", this might be updated later.
@@ -33,17 +33,17 @@ All the appearance needed for this app
 4.Click next, next, next, next, finish. 
 
 
-##Complining the app : 
+##Complining The App : 
 
 Create the files exactly as listed in the "Explaining the classes" above.
 Using eclipse ADT, either create a new emulator, or connecting a real android smartphone using USB, Click the "run" button, chose the wanted machine to run, and try it.
 
 
-##Debugging the app : 
+##Debugging The App : 
 To debug the app, follow "Compiling the app" above, to create a new FastFood.apk and to try it.
 
 
-##Creating a new version : 
+##Creating A New Version : 
 
 Since this product can only be ran on a machine which the others can't see, it will be done by exporting a compiled FastFood.apk version and sending it to everyone via Emails, to do so : <br>
 1. click File, Export, Android, Android Application Project.<br>
@@ -51,7 +51,7 @@ Since this product can only be ran on a machine which the others can't see, it w
 3. Fill in the table with not important data, and export it, email it, and all developers will be able to see.<br>
 4. I case of which the current app is working correctly as needed, the codes on the this site will be updated with the right code version.<br>
 
-##Checking and adding a new bug : 
+##Checking And Adding A New Bug : 
 
 Checking for bugs will be done during the compiling and testing step.<br>
 Adding a new bug will be done inside the <a href="https://github.com/MuhammadNe/Fast-Food/issues">Product Backlog</a> page, under the label of "bug".
