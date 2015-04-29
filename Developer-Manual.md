@@ -49,10 +49,12 @@ Since this product can only be ran on a machine which the others can't see, it w
 1. click File, Export, Android, Android Application Project.<br>
 2. Under the same project you are working on click next, then create a new keystore in order to update to new versions in the future. <br>
 3. Fill in the table with not important data, and export it, email it, and all developers will be able to see.<br>
-4. I case of which the current app is working correctly as needed, the codes on the this site will be updated.<br>
+4. I case of which the current app is working correctly as needed, the codes on the this site will be updated with the right code version.<br>
 
 ##Checking and adding a new bug : 
 
+Checking for bugs will be done during the compiling and testing step.<br>
+Adding a new bug will be done inside the <a href="https://github.com/MuhammadNe/Fast-Food/issues">Product Backlog</a> page, under the label of "bug".
 ##Coding Comments : 
 
 All classes will provided with comments to make it easily understand and modify any part of the code.
