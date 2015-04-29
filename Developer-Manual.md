@@ -40,7 +40,7 @@ Using eclipse ADT, either create a new emulator, or connecting a real android sm
 
 
 ##Debugging the app : 
-This is how you debug the app.
+To debug the app, follow "Compiling the app" above, to create a new FastFood.apk and to try it.
 
 
 ##Creating a new version : 
