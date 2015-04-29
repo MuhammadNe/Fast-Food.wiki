@@ -14,7 +14,7 @@ This documentation describes the procedures for developing this app, scheduling 
 
 <a href="https://github.com/MuhammadNe/Fast-Food/tree/master/FastFood">Get The Code.</a>
 
-## Product documentation Including Bug Report: 
+## Product Documentation Including Bug Report: 
 
 <a href="https://github.com/MuhammadNe/Fast-Food/wiki/User-Manual">User Manual.</a>
 <a href="https://github.com/MuhammadNe/Fast-Food/wiki/Developer-Manual">Developers Manual.</a>
