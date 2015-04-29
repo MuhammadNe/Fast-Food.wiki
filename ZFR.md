@@ -22,8 +22,8 @@ This documentation describes the procedures for developing this app, scheduling 
 
 ## Next Step : 
 
-| Num | Task Name | Task Description |
-| - | - | - |
+| #| Task Name | Task Description |
+| --- | --- | --- |
 |1 |a |a |
 |2 |a |a | 
 
