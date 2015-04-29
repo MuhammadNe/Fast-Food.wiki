@@ -22,7 +22,7 @@ This documentation describes the procedures for developing this app, scheduling 
 
 ## Next Step : 
 
-| # | Task Name | Task Description |
+| Num | Task Name | Task Description |
 | - | - | - |
 |1 |a |a |
 |2 |a |a | 
