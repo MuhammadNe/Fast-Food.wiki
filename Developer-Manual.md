@@ -25,7 +25,7 @@ Activities include all the needed programming for the several layouts to get the
 
 All the appearance needed for this app 
  
-##Creating a new Android Project : 
+##Creating a new Android roject : 
 
 1. Inside eclipse ADT click file, new, other, Android Application Project.
 2. Write the Application name "FastFood". project name "FastFood", Package name "android.FastFood", this might be updated later.
