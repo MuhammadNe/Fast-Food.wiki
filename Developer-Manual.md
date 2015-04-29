@@ -6,10 +6,7 @@ If you already have Eclipse ADT version 4.4 luna "or the latest version", then y
 
 Copyright (c) 2015 [Sultan KH] [Omer Od] [Muhammad Ne] [JCE].
 
-Copyright is very much is is.
-
-
-
+Will be added
 
 ##Explaining the classes : 
 
