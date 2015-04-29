@@ -1,7 +1,7 @@
 
 ## Overview : 
 
-This documentation describes the procedures for developing this app, scheduling the developing process, and getting to know all the aspects.
+This documentation describes the procedures for developing this app, scheduling the work process, and acknowledging the enviroment and all the aspects involved.
 
 ##  Product Backlog : 
 
