@@ -6,10 +6,10 @@ This project belongs to the JCE -Jerusalem College Of Engineering- Course "Softw
 
 ##Download And Install : 
 
-Using any android smartphone with version 2.3 (Gingerbread) or up
-1. Connect to Google Play store with your gmail account.
-2. Write in the search bar "FastFood" ignoring the letter case, then click on the right one with the known icon.
-3. Click Download. 
+Using any android smartphone with version 2.3 (Gingerbread) or up.<br>
+1. Connect to Google Play store with your gmail account.<br>
+2. Write in the search bar "FastFood" ignoring the letter case, then click on the right one with the known icon.<br>
+3. Click Download. <br>
 
 ##How To Use : 
 
