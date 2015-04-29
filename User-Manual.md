@@ -37,6 +37,6 @@ To add a new restaurant (not existing previously) do the following :
 Since accidents can happen, and our most concern is to someone post a wrong restaurant to our database, here is what you can do about it : <br>
 1. Click the menu button.<br>
 2. Click the "Report a bug" button, and type in whatever you want.<br>
-3. To report a wrong added restaurant, or a bad comment, a button next to the bar appears with the shape of a exclamation mark "!", click it and click yes, then the developers will deal with it.<br>
+3. To report a wrong added restaurant, or a bad comment, a button next to the bar appears with the shape of an exclamation mark "!", click it and click yes, then the developers will deal with it.<br>
 
  
