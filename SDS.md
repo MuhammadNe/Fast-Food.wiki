@@ -39,6 +39,7 @@ This diagram explains the database needed to construct a successful application.
 * **Easy To Use -** We must provide a fully functional app that is easy to use and meets all user's requirements.<br>
 * **Good Looking App -** We will also create this app in an attractive way for the user to enjoy using it.<br>
 * **Supporting All Devices -** Supporting all kinds of devices and making sure this app is compatible on all kinds of screens and android versions.<br>
+* **Protected Database -** We will prevent any cracking for the database, and always keep a backed up copy for all the restaurants and ratings.
 * **Free For You! -** This is app with all its features is free to use.<br>
 * **No Annoying Ads -** We will allow minimal ads that will not disturb the user's pleasure using the app.<br>
 
