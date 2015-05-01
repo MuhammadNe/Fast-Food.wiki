@@ -16,7 +16,7 @@ this the base for our next coding step.
 | 6 | Navigating | Medium | Navigating To Any Chosen Restaurant | Might Be A Trouble To Foreign People Trying To Find A Restaurant In An Unknown City To Them |
 | 7 | Display Restaurants List According To Distance Or Rating | Medium | This Feature Helps Users To Find A Good Restaurant Even Faster | |
 
-<a href="https://github.com/MuhammadNe/Fast-Food/wiki/Deployment-Diagram">## 2.Deployment Diagram : </a>
+##<a href="https://github.com/MuhammadNe/Fast-Food/wiki/Deployment-Diagram">## 2.Deployment Diagram : </a>
 
 A diagram that explains how the application will be deployed, using the needed devices and servers.
 
