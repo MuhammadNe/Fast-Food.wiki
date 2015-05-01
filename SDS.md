@@ -36,11 +36,11 @@ This diagram explains the database needed to construct a successful application.
 
 ## 6. Non Functional Requirements 
 
-Easy To Use - We must provide a fully functional app that is easy to use and meets all user's requirements.
-Good Looking App - We will also create this app in an attractive way to enjoy using it.
-Supporting All Devices - We will not ignore any kind of device and make sure this app compatible on all kinds of screens and android versions.
-Free For You! - This is app is free to use! all you need to do is to sign in to Facebook.
-No Annoying Ads - We will allow for minimal ads that will not disturb your pleasure using the app.
+Easy To Use - We must provide a fully functional app that is easy to use and meets all user's requirements.<br>
+Good Looking App - We will also create this app in an attractive way to enjoy using it.<br>
+Supporting All Devices - We will not ignore any kind of device and make sure this app compatible on all kinds of screens and android versions.<br>
+Free For You! - This is app is free to use! all you need to do is to sign in to Facebook.<br>
+No Annoying Ads - We will allow for minimal ads that will not disturb your pleasure using the app.<br>
 
 
 ## 7. Risk Management
