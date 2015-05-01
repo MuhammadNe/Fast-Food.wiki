@@ -8,11 +8,11 @@ this the base for our next coding step.
 
 |  -  | **Capabilities** | **Priority** | **Description** | **Risk** |
 | --- | --- | ---| --- | --- |
-| 1 | Add Restaurants | High| Adding A Restaurant | If not implemented then the number of restaurants saved in the batabase will not increase fast, which may cause this app to decease |
+| 1 | Add Restaurants | High| Adding A Restaurant | If not implemented then the number of restaurants saved in the database will not increase fast, which may cause this app to decease |
 | 2 | Reveal All Near Restaurants On Map | High | App's Main Purpose | Users will not be able to view any restaurant, which may cause this app to decease  |
 | 3 | Rating Existing Res.| Medium | Rating a Restaurant So Other People Can Check It | If not implemented then the user will have a harder time viewing a restaurant,  thus acquiring information on whether to try it or not  |
 | 4 | Navigating | Medium | Navigating To Any Chosen Restaurant | Might Be A Trouble To Foreign People Trying To Find A Restaurant In An Unknown City To Them |
-| 5 | Geo-coding | High| Searches For Cities Using Google Maps Implementation | User might not be able to get restaurants locationn in advance |
+| 5 | Geo-coding | High| Searches For Cities Using Google Maps Implementation | User might not be able to get restaurants location in advance |
 | 6 | Display Restaurants List According To Distance Or Rating | Medium | This Feature Helps Users To Find A Good Restaurant Even Faster | If not implemented then the user will have a harder time trying to organize and choosing a restaurant |
 | 7 | Facebook Login | Medium| Allows User To Add New Restaurants | Not implementing this feature and not creating a database will higher the risk of spamming bots and not being able to block them |
 
@@ -36,11 +36,11 @@ This diagram explains the database needed to construct a successful application.
 
 ## 6. Non Functional Requirements 
 
-Easy To Use - We must provide a fully functional app that is easy to use and meets all user's requirements.<br>
-Good Looking App - We will also create this app in an attractive way to enjoy using it.<br>
-Supporting All Devices - We will not ignore any kind of device and make sure this app compatible on all kinds of screens and android versions.<br>
-Free For You! - This is app is free to use! all you need to do is to sign in to Facebook.<br>
-No Annoying Ads - We will allow for minimal ads that will not disturb your pleasure using the app.<br>
+* **Easy To Use -** We must provide a fully functional app that is easy to use and meets all user's requirements.<br>
+* **Good Looking App - We will also create this app in an attractive way to enjoy using it.<br>
+* **Supporting All Devices - We will not ignore any kind of device and make sure this app compatible on all kinds of screens and android versions.<br>
+* **Free For You! - This is app is free to use! all you need to do is to sign in to Facebook.<br>
+* **No Annoying Ads - We will allow for minimal ads that will not disturb your pleasure using the app.<br>
 
 
 ## 7. Risk Management
@@ -53,4 +53,3 @@ No Annoying Ads - We will allow for minimal ads that will not disturb your pleas
 | Lack of time for developing the App | High | Medium | We will start developing the essential parts of the app, making a working product, then focus on the features. |
 
 ##8. <a href="https://github.com/MuhammadNe/Fast-Food/wiki/User-Manual">User Manual.</a> 
-
