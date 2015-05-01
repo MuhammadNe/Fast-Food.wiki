@@ -16,20 +16,20 @@ this the base for our next coding step.
 | 6 | Navigating | Medium | Navigating To Any Chosen Restaurant | Might Be A Trouble To Foreign People Trying To Find A Restaurant In An Unknown City To Them |
 | 7 | Display Restaurants List According To Distance Or Rating | Medium | This Feature Helps Users To Find A Good Restaurant Even Faster | |
 
-##<a href="https://github.com/MuhammadNe/Fast-Food/wiki/Deployment-Diagram">## 2.Deployment Diagram : </a>
+##<a href="https://github.com/MuhammadNe/Fast-Food/wiki/Deployment-Diagram">2.Deployment Diagram : </a>
 
 A diagram that explains how the application will be deployed, using the needed devices and servers.
 
- <a href="https://github.com/MuhammadNe/Fast-Food/wiki/CRC">##3. CRC Cards</a>## & <a href="https://github.com/MuhammadNe/Fast-Food/wiki/Classes-&-Objects">##Class/Object</a>
+ ##<a href="https://github.com/MuhammadNe/Fast-Food/wiki/CRC">3. CRC Cards</a> & <a href="https://github.com/MuhammadNe/Fast-Food/wiki/Classes-&-Objects">Class/Object</a>
 
 Diagrams that explain all the needed classes and objects.
 
 
-<a href="https://github.com/MuhammadNe/Fast-Food/wiki/Sequence-Diagrams">## 4. Sequence Diagrams</a>
+##<a href="https://github.com/MuhammadNe/Fast-Food/wiki/Sequence-Diagrams">4. Sequence Diagrams</a>
 
 A diagram that explains the sequence of using the app, for searching for a restaurant and adding a new one.
 
-<a href"https://github.com/MuhammadNe/Fast-Food/wiki/Persistence">## 5. Persistence</a>
+##<a href"https://github.com/MuhammadNe/Fast-Food/wiki/Persistence">5. Persistence</a>
 This diagram explains the database needed to construct a successful application.
 
 ## 6. Non Functional Requirements 
