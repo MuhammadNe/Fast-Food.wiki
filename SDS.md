@@ -10,11 +10,11 @@ this the base for our next coding step.
 | --- | --- | ---| --- | --- |
 | 1 | Add Restaurants | High| Adding A Restaurant | If Not Implemented Then The Number Of Restaurants Saved In The Database Will Not Increase Fast |
 | 2 | Reveal All Near Restaurants On Map | High | App's Main Purpose | User Will Not Be Able To Check Any Restaurant |
-| 3 | Rating Existing App | Medium | Rating A Restaurant So Other People Can Check It | If Not Implemented Then |
+| 3 | Rating Existing Res.| Medium | Rating A Restaurant So Other People Can Check It | If Not Implemented Then the user will have a harder time viewing a restaurant  |
 | 4 | Navigating | Medium | Navigating To Any Chosen Restaurant | Might Be A Trouble To Foreign People Trying To Find A Restaurant In An Unknown City To Them |
 | 5 | Geo-coding | High| Searches For Cities Using Google Maps Implementation | User Might Not Be Able To Get Restaurants Location In Advance |
-| 6 | Display Restaurants List According To Distance Or Rating | Medium | This Feature Helps Users To Find A Good Restaurant Even Faster | |
-| 7 | Facebook Login | Low | Allows User To Add New Restaurants | Not Essential For Main Purpose |
+| 6 | Display Restaurants List According To Distance Or Rating | Medium | This Feature Helps Users To Find A Good Restaurant Even Faster | If not implemented then the user will have a harder time trying to organize and choosing a restaurant |
+| 7 | Facebook Login | Medium| Allows User To Add New Restaurants | Not implementing this feature and not creating a database will higher the risk of spamming bots and not being able to block them |
 
 
 
