@@ -18,26 +18,32 @@ this the base for our next coding step.
 
 
 
-##<a href="https://github.com/MuhammadNe/Fast-Food/wiki/Deployment-Diagram">2.Deployment Diagram : </a>
+##2. <a href="https://github.com/MuhammadNe/Fast-Food/wiki/Deployment-Diagram">Deployment Diagram : </a>
 
 A diagram that explains how the application will be deployed, using the needed devices and servers.
 
-##<a href="https://github.com/MuhammadNe/Fast-Food/wiki/CRC">3. CRC Cards</a> & <a href="https://github.com/MuhammadNe/Fast-Food/wiki/Classes-&-Objects">Class/Object</a>
+##3. <a href="https://github.com/MuhammadNe/Fast-Food/wiki/CRC">CRC Cards</a> & <a href="https://github.com/MuhammadNe/Fast-Food/wiki/Classes-&-Objects">Class/Object</a>
 
 Diagrams that explain all the needed classes and objects.
 
 
-##<a href="https://github.com/MuhammadNe/Fast-Food/wiki/Sequence-Diagrams">4. Sequence Diagrams</a>
+##4. <a href="https://github.com/MuhammadNe/Fast-Food/wiki/Sequence-Diagrams">Sequence Diagrams</a>
 
 A diagram that explains the sequence of using the app, for searching for a restaurant and adding a new one.
 
-##<a href"https://github.com/MuhammadNe/Fast-Food/wiki/Persistence">5. Persistence</a>
+##5. <a href"https://github.com/MuhammadNe/Fast-Food/wiki/Persistence">Persistence</a>
 This diagram explains the database needed to construct a successful application.
 
 ## 6. Non Functional Requirements 
 
-Stand-By
-## 7.Risk Management
+Easy To Use - We must provide a fully functional app that is easy to use and meets all user's requirements.
+Good Looking App - We will also create this app in an attractive way to enjoy using it.
+Supporting All Devices - We will not ignore any kind of device and make sure this app compatible on all kinds of screens and android versions.
+Free For You! - This is app is free to use! all you need to do is to sign in to Facebook.
+No Annoying Ads - We will allow for minimal ads that will not disturb your pleasure using the app.
+
+
+## 7. Risk Management
 
 | **Risk** | **Severity** | **Probability** | **Avoidance** |
 | --- | --- | ---| --- |
@@ -46,6 +52,5 @@ Stand-By
 | A user posting false/bad information | High | High | There will be a button next to any restaurant or comment with the shape of an Exclamation Mark "!", that reports the user for bad posting |
 | Lack of time for developing the App | High | Medium | We will start developing the essential parts of the app, making a working product, then focus on the features. |
 
-## 8. User Manual : 
+##8. <a href="https://github.com/MuhammadNe/Fast-Food/wiki/User-Manual">User Manual.</a> 
 
-<a href="https://github.com/MuhammadNe/Fast-Food/wiki/User-Manual">User Manual.</a>
