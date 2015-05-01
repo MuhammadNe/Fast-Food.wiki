@@ -20,7 +20,7 @@ this the base for our next coding step.
 
 A diagram that explains how the application will be deployed, using the needed devices and servers.
 
- ##<a href="https://github.com/MuhammadNe/Fast-Food/wiki/CRC">3. CRC Cards</a> & <a href="https://github.com/MuhammadNe/Fast-Food/wiki/Classes-&-Objects">Class/Object</a>
+##<a href="https://github.com/MuhammadNe/Fast-Food/wiki/CRC">3. CRC Cards</a> & <a href="https://github.com/MuhammadNe/Fast-Food/wiki/Classes-&-Objects">Class/Object</a>
 
 Diagrams that explain all the needed classes and objects.
 
