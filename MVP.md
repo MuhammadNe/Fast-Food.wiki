@@ -20,5 +20,5 @@ OR
 
 ###<a href="https://github.com/MuhammadNe/Fast-Food/wiki/Deployment-Diagram">Deployment Diagram</a>
 ###<a href="https://github.com/MuhammadNe/Fast-Food/wiki/Sequence-Diagrams">Sequence Diagram</a>
-###UI
+###<a href="https://github.com/MuhammadNe/Fast-Food/wiki/UI">UI</a>
 
