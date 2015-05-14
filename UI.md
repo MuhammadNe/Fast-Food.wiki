@@ -4,7 +4,7 @@
 <img src="http://imageupload.co.uk/images/2015/05/14/Screenshot_2015-05-14-14-29-46.png">
 
 ## Restaurant Reviews<br>
-<img src="http://imageupload.co.uk/images/2015/05/14/Screenshot_2015-05-14-14-30-24.png">
+<img src="http://imageupload.co.uk/images/2015/05/14/Screenshot_2015-05-14-14-29-50.png">
 
 ## Map View<br>
 <img src="http://imageupload.co.uk/images/2015/05/14/Screenshot_2015-05-14-14-30-10.png">
