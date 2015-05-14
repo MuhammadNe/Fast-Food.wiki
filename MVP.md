@@ -1,6 +1,6 @@
 ## Iteration Goals 
 
-1- First UI Design : To create a working UI with all the events leading to each other in a proper way.
+1- First UI Design : To create a working UI with all the events leading to each other in a proper way.<br>
 2- Setting Up The Server : Connecting to our server, creating a database, and starting to send and receive information between the mobile device and the server.
 
 ## Team Division  
