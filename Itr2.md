@@ -16,9 +16,9 @@ the basics level are passed now we go on to the next level - Extensions
 
 |**priority**| **work** | **man in charge**|
 |---|---|---|
-|critical |Restaurant+User class and functions | Sultan|
-|critical | client functions and sending requests | Muhammad Neiroukh|
-|critical | client functions and sending requests | Omar|
+|critical |Restaurant+User class and functions | SultanKh|
+|critical | client functions and sending requests | MuhammadNe|
+|critical | client functions and sending requests | Amarode|
 
 ## Validation
 data exist in datastore
