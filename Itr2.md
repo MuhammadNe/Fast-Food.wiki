@@ -22,4 +22,4 @@ critical | client functions and sending requests | Omar
 ## Validation
 data exist in datastore
 
-## apk: (https://www.dropbox.com/s/ob7rywv5nkkp4wp/FastFood.apk?dl=0)
+## <a href="https://www.dropbox.com/s/ob7rywv5nkkp4wp/FastFood.apk?dl=0">APK</a>
