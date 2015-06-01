@@ -14,10 +14,11 @@ Restaurants data including filter.we believe we are gonna update and add more fu
 the basics level are passed now we go on to the next level - Extensions
 
 ***
-priority | work | man in charge
-critical |Restaurant+User class and functions | Sultan
-critical | client functions and sending requests | Muhammad Neiroukh
-critical | client functions and sending requests | Omar
+|priority | work | man in charge|
+|-|-|-|
+|critical |Restaurant+User class and functions | Sultan|
+|critical | client functions and sending requests | Muhammad Neiroukh|
+|critical | client functions and sending requests | Omar|
 
 ## Validation
 data exist in datastore
