@@ -13,10 +13,9 @@ all basic function needed to manipulate user request are finished. we have every
 Restaurants data including filter.we believe we are gonna update and add more function by witch will our app more efficient and answers requests more quickly.
 the basics level are passed now we go on to the next level - Extensions
 
-***
-|#|#|#|
-|priority | work | man in charge|
-|-|-|-|
+
+|**priority**| **work** | **man in charge**|
+|---|---|---|
 |critical |Restaurant+User class and functions | Sultan|
 |critical | client functions and sending requests | Muhammad Neiroukh|
 |critical | client functions and sending requests | Omar|
