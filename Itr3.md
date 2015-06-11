@@ -7,9 +7,9 @@
 3. Let the user add a new restaurant, with name and rating.
 
 ##Team Division : 
-**Server Side :** 
+**Server Side :** <br>
 SultanKh
-*Client Side : *
+**Client Side :**<br>
 MuhammadNe<br>
 Omerod
 
