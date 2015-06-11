@@ -26,6 +26,13 @@ this data-store allow multiple comment for every restaurant registered, and allo
 3.specifying a data-store set for holding users feedback for every restaurant registered into our datastores.
 user-story: "Users rating restaurants they taste before or tasting right now". this feature attracts more clients and could help promoting the actual restaurant.
 
+4.making restaurant-related functions for answering user requests; requests includes 
+* retrieve all restaurants from data-store (server side) and view them on the actual map (client side) server send all restaurants, client side manipulate all data received on the map. user story: "show me all availble restaurants in this area"
+* user would like to add a new restaurant into our database,server manipulate data received from client. 
+user story: "a good restaurant I would like to share it with others".
+ 
+
+
 ***
 
 ##Result APK : 
