@@ -15,6 +15,14 @@ Omerod
 
 ##Task Status : 
 <a href="https://huboard.com/MuhammadNe/Fast-Food">HuBoard</a>
+## working Process:
+in order to achieve the tasks mentioned above,we set sub-tasks:
+
+1-providing User-Class functions to answer related client-user request,includes:registering,password encrypts,user logout and deactivating. 
+2-specifying a data-store set for holding related user-restaurant data; "client commenting about restaurants".
+this datastore allow multiple comment for every restaurant registered, and allows user interactivity with the app.
+3- specifying a datastore set for holding users feedback for every restaurant registered into our datastores.
+user-story: "Users rating restaurants they taste before or tasting right now". this feature attracts more clients and could help promoting the actual restaurant.
 
 ##Result APK : 
 We now have a working application that can add a new restaurant, fetch all restaurants from the database, and review them in a list and map. You can download Our
