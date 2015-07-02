@@ -44,6 +44,5 @@ Omerod
 ## working Process:
 Since this was the last round, we had to fix all bugs, improve UI, and add features as much as we can. The job was done intensively in a short period of time. The developers connection was 24/7 so the job gets done. 
 
-##Result APK : 
-We now have a working application that can add a new restaurant, fetch all restaurants from the database, and review them in a list and map. You can download Our
-<a href="https://www.dropbox.com/s/ob7rywv5nkkp4wp/FastFood.apk?dl=0">APK</a>.
+##Result APK : You can download Our
+<a href="https://www.dropbox.com/s/paozy2px949hxsr/FastFood3.apk?dl=0">APK</a>.
