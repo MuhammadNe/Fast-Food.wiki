@@ -4,7 +4,7 @@
 
 ###Restaurant List Page : 
 1. Added distance to each restaurant from current location.
-2. Added Filter feature that can filter restaurant according to Rate OR Type " Rate is default ".
+2. Added Filter feature that can filter restaurant according to Rate OR Distance " Rate is default ".
 3. Added Facebook login, users can only post when they are logged in.
 4. Added Distance bar to show restaurants only in desired distance.
 5. Added info on each restaurant : Name + Rating
