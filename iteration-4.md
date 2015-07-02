@@ -2,10 +2,35 @@
 
 ##Iteration Goals : 
 
-1. Build a complete user and restaurants database.
-2. Let the user view existing restaurants in database as a list with data for every restaurant, and view them on map.
-3. Let the user add a new restaurant, with name and rating.
+###Restaurant List Page : 
+1. Added distance to each restaurant from current location.
+2. Added Filter feature that can filter restaurant according to Rate OR Type " Rate is default ".
+3. Added Facebook login, users can only post when they are logged in.
+4. Added Distance bar to show restaurants only in desired distance.
+5. Added info on each restaurant : Name + Rating
+UI IMPROVEMENTS.
+<br>
 
+###Restaurant Information page : 
+1. Added name, rating to each restaurant.
+2. Added Comments with the name of each commentator.
+UI IMPROVEMENTS.
+<br>
+
+###Map Page : 
+1. Added Marks containing information about each restaurant : Name, Rate, Distance.
+2. Added Window Info click listener that will show the desired restaurant information when clicked.
+UI IMPROVEMENTS.
+<br>
+
+###Add A New Restaurant Page : 
+UI IMPROVEMENTS.
+<br>
+
+###Facebook Share Page : 
+1. Added the feature to take a picture, write a comment, and post it to Facebook.
+UI IMPROVEMENTS.
+<br>
 ##Team Division : 
 **Server Side :** <br>
 SultanKh<br><br>
