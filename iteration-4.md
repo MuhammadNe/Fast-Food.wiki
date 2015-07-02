@@ -8,18 +8,21 @@
 3. Added Facebook login, users can only post when they are logged in.
 4. Added Distance bar to show restaurants only in desired distance.
 5. Added info on each restaurant : Name + Rating
+<br>
 UI IMPROVEMENTS.
 <br>
 
 ###Restaurant Information page : 
 1. Added name, rating to each restaurant.
 2. Added Comments with the name of each commentator.
+<br>
 UI IMPROVEMENTS.
 <br>
 
 ###Map Page : 
 1. Added Marks containing information about each restaurant : Name, Rate, Distance.
 2. Added Window Info click listener that will show the desired restaurant information when clicked.
+<br>
 UI IMPROVEMENTS.
 <br>
 
@@ -29,6 +32,7 @@ UI IMPROVEMENTS.
 
 ###Facebook Share Page : 
 1. Added the feature to take a picture, write a comment, and post it to Facebook.
+<br>
 UI IMPROVEMENTS.
 <br>
 ##Team Division : 
